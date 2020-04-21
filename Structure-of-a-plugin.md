@@ -1,5 +1,3 @@
-# Structure of a plugin
-
 ## [< Back to home](./home)
 
 JavaScript plugins at a minimum are made of up 3 things:
