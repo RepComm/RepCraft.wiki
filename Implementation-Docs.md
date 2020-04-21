@@ -13,6 +13,9 @@ This allows RepCraft to access the polyglot api and run JavaScript
 Under the hood, RepCraft simply looks in `<spigot>/repcraft/js-plugins`<br/>
 for sub-directories that have a `package.json` file in them.<br/>
 
+RepCraft uses [Gson](https://github.com/google/gson) for parsing JSON,<br/>
+this was chosen because spigot loads gson already.
+
 When it finds `package.json` it attempts to read `main` property<br/>
 which it tries to treat as a JavaScript file path run in graalvm.
 As per graalvm docs, sources that end in `.mjs` are treated as ES Modules.
