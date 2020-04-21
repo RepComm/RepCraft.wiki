@@ -1,3 +1,4 @@
+## [< Back to home](./home)
 ### RepCraft class
 RepCraft is implemented as a spigot api `JavaPlugin`<br/>
 
