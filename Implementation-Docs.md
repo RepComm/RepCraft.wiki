@@ -21,3 +21,11 @@ As per graalvm docs, sources that end in `.mjs` are treated as ES Modules.
 A more advanced implementation of spigot Listener class.<br/>
 It registers itself as a handler of every event type,<br/>
 and provides a JavaScript exposed API for listening in JS.
+
+### JS Command
+This one is pretty simple<br/>
+it is a regular minecraft command processor that<br/>
+joins the command text into a single string<br/>
+and feeds it into graalvm for evaluation<br/>
+
+Permissions are not yet implemented.
