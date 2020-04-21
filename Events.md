@@ -13,7 +13,7 @@ Events.on (
 )
 ```
 
-Where `Events` is JavaScript access to RepCraft's [JSEvent.java](/RepComm/RepCraft/blob/master/src/main/java/com/roguecircuitry/repcraft/JSEvents.java) instance
+Where `Events` is JavaScript access to RepCraft's [JSEvents.java](/RepComm/RepCraft/blob/master/src/main/java/com/roguecircuitry/repcraft/JSEvents.java) instance
 
 A demo listener that should work in a blank plugin:
 ```javascript
