@@ -21,7 +21,7 @@ A demo listener that should work in a blank plugin:
 const chatEvent = org.bukkit.event.player.AsyncPlayerChatEvent;
 
 //Listen to events of that type
-Events.on ( chatEvent , function (evt)=>{
+Events.on ( chatEvent , (evt)=>{
   //Happens every time a player chats on the server
   //evt will be of type https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/player/AsyncPlayerChatEvent.html
   
