@@ -1,5 +1,8 @@
 ## [< Back to home](./home)
 
+For a functioning, more complex example see:
+https://github.com/RepComm/extrude-repcraft
+
 JavaScript plugins at a minimum are made of up 3 things:
 1. It's folder/directory
 2. It's `package.json` definition
